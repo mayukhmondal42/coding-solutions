@@ -25,7 +25,7 @@ The **CITY** table is described as follows:
 **Language:** db2  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T12:25:20.913Z  
+**Submitted:** 2026-12-09T12:25:35.962Z  
 
 ```db2
 SELECT * FROM CITY WHERE POPULATION>100000 AND COUNTRYCODE='USA';
