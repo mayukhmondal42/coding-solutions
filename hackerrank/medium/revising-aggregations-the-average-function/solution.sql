@@ -1,2 +1,2 @@
-select avg(population) from city
+select sum(population) from city
 where district = 'California';
