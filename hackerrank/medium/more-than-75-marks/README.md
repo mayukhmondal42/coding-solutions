@@ -1,4 +1,4 @@
-# Weather Observation Station 12
+# Higher Than 75 Marks
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
 
@@ -23,12 +23,11 @@ The *Name* column only contains uppercase (`A`-`Z`) and lowercase (`a`-`z`) lett
 **Language:** SQL  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-11T12:45:35.489Z  
+**Submitted:** 2026-12-11T13:39:52.327Z  
 
 ```sql
-SELECT DISTINCT CITY FROM STATION
-WHERE LEFT(CITY,1) NOT IN ('A','E','I','O','U')
-AND RIGHT(CITY,1) NOT IN ('A','E','I','O','U');
+SELECT name FROM STudents
+WHERE marks > 75 order by right(name,3),id;
 
 ```
 
