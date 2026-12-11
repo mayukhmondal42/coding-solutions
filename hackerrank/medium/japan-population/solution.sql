@@ -1,1 +1,2 @@
-select floor(avg(population)) from city;
+select sum(population) from city
+where countrycode = 'JPN';
