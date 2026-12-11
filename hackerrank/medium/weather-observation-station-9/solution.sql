@@ -1,4 +1,2 @@
-/*
-Enter your query here.
-*/
-SELECT distinct CITY FROM STATION where CITY in(SELECT CITY FROM STATION where (CITY LIKE'A%'or city like'E%' or city like'I%'or city like'O%'or city like'U%')and (CITY LIKE'%A'or city like'%E' or city like'%I'or city like'%O'or city like'%U'));
+
+SELECT distinct city FROM STATION WHERE  (CITY LIKE '%A' OR CITY LIKE '%E' OR CITY LIKE '%I' OR CITY LIKE '%O' OR CITY LIKE '%U');
