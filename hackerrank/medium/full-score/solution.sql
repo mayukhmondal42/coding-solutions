@@ -1,6 +1,9 @@
-select
-case when grades.grade < 8 then null
-else students.name end,
-grades.grade, students.marks from students join grades
-on students.marks between grades.min_mark and grades.max_mark
-order by grades.grade desc, students.name asc, students.marks asc;
+SELECT H.hacker_id, H.name
+FROM Submissions S
+JOIN Challenges C ON S.challenge_id = C.challenge_id
+JOIN Difficulty D ON C.difficulty_level = D.difficulty_level
+JOIN Hackers H ON S.hacker_id = H.hacker_id
+WHERE S.score = D.score
+GROUP BY H.hacker_id, H.name
+HAVING COUNT(DISTINCT S.challenge_id) > 1
+ORDER BY COUNT(DISTINCT S.challenge_id) DESC, H.hacker_id ASC;
