@@ -1,4 +1,4 @@
-# Average Population of Each Continent
+# The Report
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
 
@@ -64,12 +64,15 @@ So, the following students got <em>8</em>, <em>9</em> or <em>10</em> grades:
 **Language:** SQL  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-11T15:31:22.616Z  
+**Submitted:** 2026-12-11T16:46:48.857Z  
 
 ```sql
-select country.continent, floor(avg(city.population)) from country join city
-on city.countrycode = country.code
-group by country.continent;
+select
+case when grades.grade < 8 then null
+else students.name end,
+grades.grade, students.marks from students join grades
+on students.marks between grades.min_mark and grades.max_mark
+order by grades.grade desc, students.name asc, students.marks asc;
 
 ```
 
