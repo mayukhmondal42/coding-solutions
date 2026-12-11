@@ -1,4 +1,4 @@
-# Weather Observation Station 10
+# Weather Observation Station 11
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
 
@@ -21,10 +21,12 @@ where *LAT\_N* is the northern latitude and *LONG\_W* is the western longitude.
 **Language:** SQL  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-11T12:22:32.732Z  
+**Submitted:** 2026-12-11T12:40:53.074Z  
 
 ```sql
-SELECT DISTINCT CITY FROM STATION WHERE CITY NOT IN (SELECT CITY FROM STATION WHERE(CITY LIKE '%A' OR CITY LIKE '%E' OR CITY LIKE '%I' OR CITY LIKE '%O' OR CITY LIKE '%U'));
+SELECT DISTINCT CITY FROM STATION
+WHERE LEFT(CITY,1) NOT IN ('A','E','I','O','U')
+OR RIGHT(CITY,1) NOT IN ('A','E','I','O','U');
 
 ```
 
