@@ -1,4 +1,4 @@
-# The Blunder
+# Top Earners
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
 
@@ -25,10 +25,12 @@ where _employee\_id_ is an employee's ID number, _name_ is their name, _months_ 
 **Language:** SQL  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-11T19:37:22.147Z  
+**Submitted:** 2026-12-11T19:53:21.072Z  
 
 ```sql
-select ceil(avg(salary) - avg(replace(salary, '0', ''))) from employees;
+select salary * months, count(*) from employee
+group by salary * months
+order by salary * months desc limit 1
 
 ```
 
