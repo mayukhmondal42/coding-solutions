@@ -1,4 +1,4 @@
-# Draw The Triangle 2
+# Draw The Triangle 1
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
 
@@ -26,12 +26,12 @@ For example, the output for all prime numbers $\leq 10$ would be:
 **Language:** SQL  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-11T21:08:05.518Z  
+**Submitted:** 2026-12-11T21:16:33.944Z  
 
 ```sql
-set @row = 0;
-select repeat('* ', @row := @row + 1) from information_schema.tables
-where @row < 20;
+set @row = 21;
+select repeat('* ', @row := @row - 1) from information_schema.tables
+where @row > 0;
 
 ```
 
