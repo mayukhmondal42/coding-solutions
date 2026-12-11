@@ -1,4 +1,4 @@
-# Higher Than 75 Marks
+# Employee Names
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
 
@@ -25,11 +25,11 @@ where _employee\_id_ is an employee's ID number, _name_ is their name, _months_ 
 **Language:** SQL  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-11T13:40:03.292Z  
+**Submitted:** 2026-12-11T13:44:00.243Z  
 
 ```sql
-SELECT name FROM STudents
-WHERE marks > 75 order by right(name,3),id;
+SELECT NAME FROM EMPLOYEE
+ORDER BY NAME;
 
 ```
 
