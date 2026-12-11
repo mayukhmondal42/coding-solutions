@@ -1,4 +1,4 @@
-# African Cities
+# Average Population of Each Continent
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
 
@@ -28,12 +28,12 @@ The **CITY** and **COUNTRY** tables are described as follows:
 **Language:** SQL  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-11T15:20:28.488Z  
+**Submitted:** 2026-12-11T15:30:33.096Z  
 
 ```sql
-select city.name from city join country
+select country.continent, floor(avg(city.population)) from country join city
 on city.countrycode = country.code
-where country.continent = 'Africa';
+group by country.continent;
 
 ```
 
