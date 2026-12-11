@@ -1,4 +1,4 @@
-# Population Density Difference
+# The Blunder
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
 
@@ -27,10 +27,10 @@ The **EMPLOYEES** table is described as follows:
 **Language:** SQL  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-11T19:24:38.675Z  
+**Submitted:** 2026-12-11T19:37:19.117Z  
 
 ```sql
-select max(population) - min(population) from city;
+select ceil(avg(salary) - avg(replace(salary, '0', ''))) from employees;
 
 ```
 
