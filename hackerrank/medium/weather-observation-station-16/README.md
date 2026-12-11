@@ -1,0 +1,37 @@
+# Weather Observation Station 15
+
+![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
+
+## Problem
+
+Query the smallest *Northern Latitude* (*LAT\_N*) from **STATION** that is greater than $38.7780$. Round your answer to $4$ decimal places.
+
+**Input Format**
+
+The **STATION** table is described as follows:
+
+<img src="https://s3.amazonaws.com/hr-challenge-images/9336/1449345840-5f0a551030-Station.jpg" title="Station.jpg" />
+
+where *LAT\_N* is the northern latitude and *LONG\_W* is the western longitude. 
+
+**Output Format**
+
+## Solution
+
+**Language:** SQL  
+**Runtime:** N/A  
+**Memory:** N/A  
+**Submitted:** 2026-12-11T20:31:10.626Z  
+
+```sql
+select round(long_w, 4) from station
+where lat_n = (
+    select max(lat_n) from station
+    where lat_n < 137.2345
+);
+
+```
+
+---
+
+[View on HackerRank](https://www.hackerrank.com/challenges/weather-observation-station-16/problem)
