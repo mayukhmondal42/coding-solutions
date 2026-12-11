@@ -1,3 +1,3 @@
-select city.name from city join country
+select country.continent, floor(avg(city.population)) from country join city
 on city.countrycode = country.code
-where country.continent = 'Africa';
+group by country.continent;
