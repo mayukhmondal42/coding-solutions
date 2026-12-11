@@ -1,3 +1,2 @@
-SELECT DISTINCT CITY FROM STATION
-WHERE LEFT(CITY,1) NOT IN ('A','E','I','O','U')
-AND RIGHT(CITY,1) NOT IN ('A','E','I','O','U');
+SELECT name FROM STudents
+WHERE marks > 75 order by right(name,3),id;
