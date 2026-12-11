@@ -1,2 +1,1 @@
-select avg(population) from city
-where district = 'California';
+select floor(avg(population)) from city;
