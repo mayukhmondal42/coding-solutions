@@ -52,7 +52,7 @@ The <em>Binary Tree</em> below illustrates the sample:
 **Language:** SQL  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-12T15:49:13.930Z  
+**Submitted:** 2026-12-12T15:49:33.516Z  
 
 ```sql
 select N,
