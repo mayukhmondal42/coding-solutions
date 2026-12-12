@@ -60,9 +60,9 @@ Output:
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 320 ms (beats 99.99%)  
+**Runtime:** 422 ms (beats 70.24%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-12-12T19:32:34.645Z  
+**Submitted:** 2026-12-12T19:44:19.851Z  
 
 ```sql
 select distinct author_id as id from Views
